@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**Empty-Skyes/Empty-Skyes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<sub>NET-SLUM / USER DIRECTORY / 001</sub>
 
-Here are some ideas to get you started:
+# kite
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`SOFTWARE DEVELOPER // NETWORK WANDERER`
+
+---
+
+Software developer with an interest in obscure systems, virtual worlds
+and things that probably weren't meant to be taken apart.
+
+## 01 / Interests
+
+- Software development
+- Game modding & preservation
+- Linux & self-hosting
+- Virtual worlds & old internet culture
+
+## 02 / Environment
+
+`CachyOS` · `KDE Plasma` · `fish` · `VS Code`
+
+## 03 / Toolchain
+
+`PHP` `Symfony` `JavaScript` `HTML` `CSS` `MySQL` `PostgreSQL` `Docker` `Git`
+
+---
+
+<div>
+
+<sub>END OF TRANSMISSION // CONNECTION REMAINS OPEN</sub>
+
+</div>
